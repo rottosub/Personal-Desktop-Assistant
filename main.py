@@ -78,3 +78,4 @@ while True:
         print("Sorry, could not understand your voice.")
     except sr.RequestError as e:
         print(f"Could not request results; {e}")
+        
